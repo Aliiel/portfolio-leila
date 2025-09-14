@@ -1,24 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+# Portfolio-Leïla
 
-First, run the development server:
+Portfolio-leila is my personal portfolio, built with [Next.js](https://nextjs.org), TypeScript, and [TailwindCSS](https://tailwindcss.com).  
+It allows me to showcase my projects, manage my work, and enable companies to contact me easily.
 
+⚠️ Currently under development
+
+
+## Features
+
+- About me / personal presentation
+- Showcase of projects and skills
+- Contact form for companies
+- Pages styled with TailwindCSS
+- TypeScript for added safety and maintainability
+
+
+## Installation
+
+1. Clone the project :
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/Aliiel/portfolio-leila.git
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies :
+```bash
+npm install 
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Start the development server:
+```bash
+npm run dev 
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This project will be accessible at : http://localhost:3000
+
 
 ## Learn More
 
