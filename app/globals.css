@@ -1,6 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
 @import "tailwindcss";
 
 @theme {
   --font-anton: "Anton", sans-serif; 
+}
+
+@theme {
+  --font-bitcount-grid-double: "Bitcount Grid Double", system-ui;
+}
+
+@theme {
+  --font-story-script: "Story Script", sans-serif;
 }
