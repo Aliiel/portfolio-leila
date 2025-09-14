@@ -1,13 +1,12 @@
-import 'animate.css';
-import Header from './components/header';
-import Footer from './components/footer';
+import "animate.css";
+import Header from "./components/header";
+import Footer from "./components/footer";
 
 export default function Home() {
   return (
     <div>
-    <Header/>
-    <Footer/>
+      <Header />
+      <Footer />
     </div>
-    
   );
 }
