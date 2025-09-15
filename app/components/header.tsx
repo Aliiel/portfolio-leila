@@ -4,7 +4,7 @@ import Image from "next/image";
 
 function Header() {
   return (
-    <header className="bg-black/90 text-white py-4 px-6 w-screen">
+    <header className="bg-black/90 text-white py-4 px-6 w-screen z-50">
       <div className="flex justify-between items-center mb-4">
         <div className="ml-10">
           <Link href="/">
