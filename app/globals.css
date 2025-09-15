@@ -14,3 +14,7 @@
 @theme {
   --font-story-script: "Story Script", sans-serif;
 }
+
+html {
+  scroll-behavior: smooth;
+}
