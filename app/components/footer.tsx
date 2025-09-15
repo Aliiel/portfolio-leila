@@ -1,18 +1,17 @@
-import Link from "next/link";
+import { WrenchIcon } from "@heroicons/react/24/outline";
+import { LiaCopyrightSolid } from "react-icons/lia";
 
 function Footer() {
   return (
-    <footer className="bg-black/90 text-white fixed bottom-0 w-full h-24 flex flex-col justify-between py-2 px-6">
-      <div className="flex justify-center items-center gap-2 text-sm mt-3">
-        &copy; LM.
-        <Link href="/" className="hover:font-bold">
-          Leïla Mouaci - Portfolio
-        </Link>
-        Tous droits réservés
+    <footer className="bg-black/90 text-white fixed bottom-0 w-full h-24 flex flex-col justify-center py-2 px-6">
+      <div className="flex justify-center items-center gap-2 text-sm mt-2">
+        2025
+        <LiaCopyrightSolid />
+        Leïla Mouaci
       </div>
-
-      <div className="flex justify-end items-center text-sm font-story-script mb-2">
-        Designed by Leïla Mouaci
+      <div className="flex justify-center items-center gap-2 text-sm mb-2">
+        <WrenchIcon className="size-3 text-[#FCFF4B]" />
+        Développé avec Next.js & stylisé avec Tailwind CSS
       </div>
     </footer>
   );

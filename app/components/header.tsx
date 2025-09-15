@@ -1,26 +1,43 @@
 import React from "react";
-import { FaLinkedin } from "react-icons/fa";
-import { FaGithub } from "react-icons/fa";
+import Link from "next/link";
+import Image from "next/image";
 
-export default function Header() {
+function Header() {
   return (
     <header className="bg-black/90 text-white py-4 px-6 w-screen">
-      <div className="text-center mb-6 mt-3">
-        <h1 className="animate__animated animate__backInDown text-4xl font-anton text-[#B380DF]">
-          Leïla Mouaci
-        </h1>
-        <h2 className="animate__animated animate__backInUp text-4xl font-bitcount-grid-double italic text-[#B380DF]">
-          Développeuse Backend
-        </h2>
-      </div>
-
       <div className="flex justify-between items-center mb-4">
-        <div className="flex-1 flex justify-center not-last:items-center gap-5 text-lg font-semibold">
+        <div className="ml-10">
+          <Link href="/">
+            <Image
+              src="/MLogo.png"
+              alt="MLogo"
+              width={100}
+              height={90}
+              className="transition-transform duration-300 hover:scale-110"
+            />
+          </Link>
+        </div>
+
+        <div className="flex-1 flex justify-center gap-5 text-lg font-semibold">
+          <a
+            href="#home"
+            className="hover:font-bold hover:text-[#B380DF] transition duration-200"
+          >
+            Home
+          </a>
+          <span>|</span>
           <a
             href="#about"
             className="hover:font-bold hover:text-[#B380DF] transition duration-200"
           >
             A propos
+          </a>
+          <span>|</span>
+          <a
+            href="#skills"
+            className="hover:font-bold hover:text-[#B380DF] transition duration-200"
+          >
+            Skills
           </a>
           <span>|</span>
           <a
@@ -38,23 +55,14 @@ export default function Header() {
           </a>
         </div>
 
-        <div className="flex items-center gap-6 text-xl">
-          <a
-            href="https://github.com/Aliiel"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <FaGithub className="hover:text-[#B380DF] transition duration-200" />
-          </a>
-          <a
-            href="https://www.linkedin.com/in/leila-mouaci/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <FaLinkedin className="hover:text-[#B380DF] transition duration-200" />
-          </a>
+        <div className="mr-6">
+          <button className="text-sm border px-3 py-1 rounded hover:text-[#B380DF] transition duration-200">
+            EN
+          </button>
         </div>
       </div>
     </header>
   );
 }
+
+export default Header;
