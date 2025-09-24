@@ -4,15 +4,15 @@ import Image from "next/image";
 
 function Header() {
   return (
-    <header className="bg-black/90 text-white py-4 px-6 w-screen z-50">
+    <header className="bg-black/75 text-white py-4 px-6 w-screen fixed top-0 z-50">
       <div className="flex justify-between items-center mb-4">
         <div className="ml-10">
           <Link href="/">
             <Image
               src="/MLogo.png"
               alt="MLogo"
-              width={100}
-              height={90}
+              width={80}
+              height={70}
               className="transition-transform duration-300 hover:scale-110"
             />
           </Link>
@@ -23,14 +23,7 @@ function Header() {
             href="#home"
             className="hover:font-bold hover:text-[#B380DF] transition duration-200"
           >
-            Home
-          </a>
-          <span>|</span>
-          <a
-            href="#about"
-            className="hover:font-bold hover:text-[#B380DF] transition duration-200"
-          >
-            A propos
+            Accueil
           </a>
           <span>|</span>
           <a
@@ -45,6 +38,13 @@ function Header() {
             className="hover:font-bold hover:text-[#B380DF] transition duration-200"
           >
             Projets
+          </a>
+          <span>|</span>
+          <a
+            href="#about"
+            className="hover:font-bold hover:text-[#B380DF] transition duration-200"
+          >
+            A propos
           </a>
           <span>|</span>
           <a
